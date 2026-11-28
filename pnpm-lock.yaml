@@ -9,12 +9,12 @@ importers:
   .:
     dependencies:
       zod:
-        specifier: ^4.4.3
+        specifier: ^4.6.7
         version: 4.6.7
     devDependencies:
       '@robdel12/cricket':
-        specifier: github:Robdel12/cricket#6dc0df1927016e7646907b9b00753b7201edddca
-        version: https://codeload.github.com/Robdel12/cricket/tar.gz/6dc0df1927016e7646907b9b00753b7201edddca
+        specifier: github:Robdel12/cricket#2a3844559bde2a775e1cc8b42bd4aac1258d6e7e
+        version: https://codeload.github.com/Robdel12/cricket/tar.gz/2a3844559bde2a775e1cc8b42bd4aac1258d6e7e
       react:
         specifier: ^19.2.0
         version: 19.3.1
@@ -24,10 +24,10 @@ importers:
 
 packages:
 
-  '@robdel12/cricket@https://codeload.github.com/Robdel12/cricket/tar.gz/6dc0df1927016e7646907b9b00753b7201edddca':
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/Robdel12/cricket/tar.gz/6dc0df1927016e7646907b9b00753b7201edddca}
+  '@robdel12/cricket@https://codeload.github.com/Robdel12/cricket/tar.gz/2a3844559bde2a775e1cc8b42bd4aac1258d6e7e':
+    resolution: {gitHosted: true, integrity: sha512-K0gckzhfJdHaa4tId3qfthH6niEz/+Il9f8QlOPm78+5bh2Zw3J6WxofGntjOD3aJQNCH9isQO/Q15CpqJEs3A==, tarball: https://codeload.github.com/Robdel12/cricket/tar.gz/2a3844559bde2a775e1cc8b42bd4aac1258d6e7e}
     version: 0.1.0
-    engines: {node: '>=24'}
+    engines: {node: ^24.22.3 || >=26.13.1}
     hasBin: true
 
   busboy@1.6.0:
@@ -87,6 +87,9 @@ packages:
   is-core-module@2.17.0:
     resolution: {integrity: sha512-J/vG0zBCbIKOQFfufSwyXdMrsohyJIUNkrnmo6WZGzoM7tr/lsbfW5b2BvisL6zsyMzK9UxV9L6c7AoFbyXHOA==}
     engines: {node: '>= 0.4'}
+
+  jose@6.2.18:
+    resolution: {integrity: sha512-doV4thUwgkrycJH4yLeqwTGIIZphHl+pk7CPReuMIhYhncmgzdko85MaCG4YQFTxqMFr1/oEH32tZuKKovcDEg==}
 
   knex@3.3.0:
     resolution: {integrity: sha512-LgWl031hNuLv9Lhxdd9093zULa2aNcoP04Bk29e5NidgRcEr/T0rAr2WYi4BhjTiCDoQiRU56meUE5rppLKZzQ==}
@@ -179,16 +182,22 @@ packages:
     resolution: {integrity: sha512-Cc+OraorugtXNfs50hU9KS369rFXCfgGLpfCfvlc+Ud5u6VWmUQsOAa9HbTvheQdYnrdJqqv1e5oIqXppMYnSw==}
     engines: {node: '>=8'}
 
+  xstate@6.0.0-beta.3:
+    resolution: {integrity: sha512-b6C6SQ9cern6sD531uHcwOH94lBL+701Jd/VRSkzT8oAV1AKTT9oXFZtvC5DajUU4+8gmTLBTMHjZjd0VrsmAg==}
+    hasBin: true
+
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
 
-  '@robdel12/cricket@https://codeload.github.com/Robdel12/cricket/tar.gz/6dc0df1927016e7646907b9b00753b7201edddca':
+  '@robdel12/cricket@https://codeload.github.com/Robdel12/cricket/tar.gz/2a3844559bde2a775e1cc8b42bd4aac1258d6e7e':
     dependencies:
       busboy: 1.6.0
       cron-parser: 5.10.2
+      jose: 6.2.18
       knex: 3.3.0
+      xstate: 6.0.0-beta.3
       zod: 4.6.7
     transitivePeerDependencies:
       - better-sqlite3
@@ -239,6 +248,8 @@ snapshots:
   is-core-module@2.17.0:
     dependencies:
       hasown: 2.0.4
+
+  jose@6.2.18: {}
 
   knex@3.3.0:
     dependencies:
@@ -298,5 +309,7 @@ snapshots:
   tarn@3.1.2: {}
 
   tildify@2.0.0: {}
+
+  xstate@6.0.0-beta.3: {}
 
   zod@4.6.7: {}
