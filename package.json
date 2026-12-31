@@ -23,7 +23,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@robdel12/cricket": "github:Robdel12/cricket#2a3844559bde2a775e1cc8b42bd4aac1258d6e7e",
+    "@robdel12/cricket": "0.1.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },

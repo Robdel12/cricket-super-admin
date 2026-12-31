@@ -13,8 +13,8 @@ importers:
         version: 4.6.7
     devDependencies:
       '@robdel12/cricket':
-        specifier: github:Robdel12/cricket#2a3844559bde2a775e1cc8b42bd4aac1258d6e7e
-        version: https://codeload.github.com/Robdel12/cricket/tar.gz/2a3844559bde2a775e1cc8b42bd4aac1258d6e7e
+        specifier: 0.1.1
+        version: 0.1.1
       react:
         specifier: ^19.2.0
         version: 19.3.1
@@ -24,9 +24,8 @@ importers:
 
 packages:
 
-  '@robdel12/cricket@https://codeload.github.com/Robdel12/cricket/tar.gz/2a3844559bde2a775e1cc8b42bd4aac1258d6e7e':
-    resolution: {gitHosted: true, integrity: sha512-K0gckzhfJdHaa4tId3qfthH6niEz/+Il9f8QlOPm78+5bh2Zw3J6WxofGntjOD3aJQNCH9isQO/Q15CpqJEs3A==, tarball: https://codeload.github.com/Robdel12/cricket/tar.gz/2a3844559bde2a775e1cc8b42bd4aac1258d6e7e}
-    version: 0.1.0
+  '@robdel12/cricket@0.1.1':
+    resolution: {integrity: sha512-ZjUEb4ko4I27ltzLDV0xss6tGYGFtuRqSuky1dzbF5fX7//0q7k330hZw32IEHZ/PqrY0K5mox2S36stfy4HnQ==}
     engines: {node: ^24.22.3 || >=26.13.1}
     hasBin: true
 
@@ -191,7 +190,7 @@ packages:
 
 snapshots:
 
-  '@robdel12/cricket@https://codeload.github.com/Robdel12/cricket/tar.gz/2a3844559bde2a775e1cc8b42bd4aac1258d6e7e':
+  '@robdel12/cricket@0.1.1':
     dependencies:
       busboy: 1.6.0
       cron-parser: 5.10.2
